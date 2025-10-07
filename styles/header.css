@@ -1,0 +1,132 @@
+.header{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 100px;
+    flex-wrap:wrap ;
+    cursor: pointer;   
+}
+
+
+.saviour-pete-header-container{
+    display: flex;
+
+}
+
+
+.saviour-pete-header{
+    font-family: arial;
+    font-size: 25px;
+    margin-right: 180px;
+    margin-top: 25px;
+    font-weight: 500;
+    
+  
+}
+.saviour-pete-header:hover{
+    color:#007BFF;
+
+}
+
+
+.about-container{
+    display: flex;
+   
+
+    
+}
+
+
+
+.about-header{
+    font-family: arial;
+    font-size: 14px;
+    margin-top: 30px;
+    margin-right: 30px;
+
+}
+.about-header:hover{
+    color:#007BFF;;
+}
+.experience-header{
+    font-family: arial;
+    font-size: 14px;
+    margin-top: 30px;
+    margin-right: 20px;
+}
+.experience-header:hover{
+    color:#007BFF;
+}
+    
+
+.projects-header{
+    font-family: arial;
+    font-size: 14px;
+    margin-top: 30px;
+    margin-right: 20px;
+
+}
+.projects-header:hover{
+    color:#007BFF;;
+}
+.pro-view-op{
+    display: inline;
+    position: relative;
+}
+.view-mywork{
+    margin-left: 15px;
+    border-color: #007BFF;
+    border-style: solid;
+    border-width: 1px;
+    background-color:white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    position: absolute;
+    left:0;
+    top: 70%;
+    width: 50px;
+    color: #007BFF;
+    font-family: arial;
+    padding-left: 10px;
+    font-size: 12px;
+}
+.pro-view-op:hover .view-mywork{
+    opacity: 1;
+
+
+}
+.email-con-op{
+    display: inline-block;
+    position: relative;
+}
+.email-me{
+    margin-left: 15px;
+    border-color: #007BFF;
+    border-style: solid;
+    border-width: 1px;
+    background-color:white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    position: absolute;
+    left:0;
+    top: 70%;
+    width: 45px;
+    color: #007BFF;
+    font-family: arial;
+    padding-left: 10px;
+    font-size: 12px;
+}
+.email-con-op:hover .email-me{
+    opacity: 1;
+}
+.contact-header{
+    font-family: arial;
+    font-size: 14px;
+    margin-top: 30px;
+    margin-right: 20px;
+   
+}
+.contact-header:hover{
+    color:#007BFF;;
+}
+

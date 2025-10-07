@@ -1,0 +1,76 @@
+.projects-container{
+    display: flex;
+    margin-top: 0px;
+    justify-content: center;
+    gap: 13px;
+    align-items: center;
+    margin-bottom: 150px;
+}
+@media (max-width: 600px){.projects-container{
+    flex-direction: column;
+    row-gap: 20px;
+}}
+.projectone{
+    
+    height: 150px;
+    width: 160px;
+    border-color: black;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.projectone:hover{
+    border-color:#007BFF;
+    border-style: solid;
+
+}
+.dottiverify-image{
+    height: 60px;
+    width: 110px;
+  
+    margin-bottom: 8px;
+
+    border-radius: 15px;
+    border-color: lightgray;
+    border-style: olid;
+    border-width: 1px;
+}
+.dottiverify-image:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+    
+
+    cursor: pointer;
+}
+.yournumberone{
+    font-family: arial;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.projectwobutton{
+    
+
+
+}
+.projectwobutton button{
+    background-color:white ;
+    height: 20px;
+    width: 60px;
+    border-color: gray;
+    font-size: 9px;
+    border-width: 1px;
+    border-radius: 25px;
+
+}
+.projectwobutton button:hover{
+    background-color:#007BFF;
+    border: none;
+    color: white;
+    cursor: pointer;
+}

@@ -1,0 +1,31 @@
+.about-exp-container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+    height: 80px;
+    width: 100%;
+
+    row-gap: 20px;
+    align-items: center;
+    
+   
+}
+.about-exp-contwo{
+    display: flex;
+    width: 300px;
+
+    justify-content: space-between;
+    
+    
+    font-family: arial;
+    font-size: 16px;
+    
+
+    align-items: center;
+    text-align: center;
+}
+.copyright{
+    font-size: 10px;
+    font-family: arial;
+}

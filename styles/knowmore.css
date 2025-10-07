@@ -1,0 +1,33 @@
+.knowmore-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.knowmore{
+    font-family: arial;
+    font-size: 9px;
+    margin-left: 0px;
+
+}
+.knowmore:hover{
+    color:#007BFF ;
+}
+
+.Aboutme{
+    font-size: 20px;
+    font-family: arial;
+    font-weight: bold;
+}
+.Aboutme:hover{
+    color: #007BFF;
+
+}
+
+.moreaboutme{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0px;
+    margin-left: 0px;
+}

@@ -1,0 +1,135 @@
+.my-experience{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    
+}
+
+.myprofile-container{
+    display: flex;
+    
+    
+}
+.mypofile{
+    height: 180px;
+    border-radius: 10px;
+    width: 170px;
+}
+.my-experience-education-container{
+    display: flex;
+    margin-left: px;
+    margin-bottom: px;
+    margin-top: 20px;
+    
+}
+.my-experience-education-container-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: px;
+    
+
+    
+}
+.experience-container{
+    flex-direction: column;
+    gap: 2px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-color: gray;
+    border-style: solid;
+    border-width: 1px;
+    height:75px ;
+    width: 160px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+.experience-container:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-10px);
+    border-color: #007BFF;
+
+}
+.experienceicon{
+    height: 15px;
+}
+.experience-years{
+    font-family: arial;
+    font-size: 11px;
+    font-weight: bold;
+}
+.education-container{
+    display: flex;
+    gap: 2px;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-color:gray;
+    border-style: solid;
+    border-width: 1px;
+    height:75px ;
+    width: 160px;
+    border-radius: 12px;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+
+}
+.education-container:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-10px);
+    border-color: #007BFF;
+
+    
+
+}
+.educationicon{
+    height: 15px;
+}
+.education{
+    font-family: arial;
+    font-size:11px;
+    font-weight: bold;
+
+}
+
+
+.twoyears{
+    font-family: arial;
+    font-size: 9px;
+    
+
+
+}
+.f-developer{
+    font-family: arial;
+    font-size: 8px;
+    color: gray;
+   
+
+}
+.french{
+    font-family: arial;
+    font-size: 8px;
+    color: gray;
+    
+}
+.u-c{
+    display: block;
+    color: bisque;
+    
+
+}
+.aboutme-info{
+    margin-top: 10px;
+    width: 400px;
+    font-size: 12px;
+    font-family: arial;
+    font-weight: bold;
+    text-align: center;
+}

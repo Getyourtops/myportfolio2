@@ -1,0 +1,22 @@
+.get-intouch{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.getintouch{
+    font-family: arial;
+    font-size: 9px;
+    margin-bottom: 10px;
+
+}
+.contact-me{
+    font-family: arial;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.contact-me:hover{
+    color:#007BFF;
+    
+}

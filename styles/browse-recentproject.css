@@ -1,0 +1,25 @@
+.browse-recentproject{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 0px;
+
+
+}
+.browse-myrecent{
+    font-size: 9px;
+    font-family: arial;
+}
+.browse-myrecent:hover{
+    color:#007BFF ;
+}
+.my-projects{
+    font-size: 27px;
+    font-family: arial;
+    font-weight: bold;
+}
+.my-projects:hover{
+    color:#007BFF ;
+}

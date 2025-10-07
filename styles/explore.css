@@ -1,0 +1,20 @@
+.explore-container{
+    display: flex;
+    justify-content: center;
+    
+}
+.explor-container{
+        display: flex;
+    justify-content: center;
+    margin-bottom: 100px; 
+
+}
+.explore{
+    font-family: arial;
+    font-size: 8px;
+}
+.e-experience{
+    font-family: arial;
+    font-size: 20px;
+    font-weight: bold;
+}

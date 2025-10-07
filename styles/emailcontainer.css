@@ -1,0 +1,56 @@
+.emailcontainer{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 150px;
+
+}
+.emailborder{
+    height: 50px;
+    width: 260px;
+    border-width: 1px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    flex-direction: row;
+    border-color: gray;
+    border-style: solid;
+}
+.emailborder:hover{
+    border-color :#007BFF;
+    border-style: solid;
+    cursor: pointer;
+
+
+}
+.example-flex{
+    display: flex;
+    margin-left: 10px;
+    
+}
+.email-flex{
+    display: flex;
+    margin-right: 10px;
+}
+.email-logo{
+    height: 19px;
+    align-items: center;
+
+    border-radius: 8px;
+    margin-right: 3px;
+   
+
+
+
+}
+.email-text{
+    font-size: 12px;
+    font-family: arial;
+    margin-top: 3px;
+  
+
+    
+}

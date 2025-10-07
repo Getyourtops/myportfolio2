@@ -1,0 +1,62 @@
+.exploremyexperience{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0px;
+    
+}
+
+.rightsection{
+    border-color: gray;
+    border-width: 1px;
+    border-radius: 12px;
+    border-style: solid;
+    height: 190px;
+    width: 260px;
+    
+}
+.FrontendDevelopmentdiv{
+    display: flex;
+    font-size: 12px;
+    font-family: arial;
+    margin-top: 10px;
+    justify-content: center;
+}
+.imagediv{
+    display: flex;
+    flex-direction: row;
+}
+.checkmark{
+    height: 14px;
+    margin-right: 12px;
+}
+.html-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 28px;
+    font-family: arial;
+    font-size: 11px;
+    margin-top: 25px;
+}
+.f-experience{
+    color: gray;
+    font-size: 10px;
+    margin-left:25px;
+    margin-bottom: 25px;
+}
+
+.leftsection{
+    border-color: gray;
+    border-style: solid;
+    height: 150px;
+    width: 250px;
+    margin-left: 10px;
+
+}
+.BackendDevelopmentdiv{
+    display: flex;
+    justify-content: center;
+}
+
+
